@@ -40,9 +40,9 @@ const Register = () => {
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2 ml-1">Full Name</label>
               <div className="relative group">
-                <div className="absolute inset-y-0 left-0 w-12 flex items-center justify-center pointer-events-none text-gray-400 group-focus-within:text-primary-500 transition-colors">
+                {/* <div className="absolute inset-y-0 left-0 w-12 flex items-center justify-center pointer-events-none text-gray-400 group-focus-within:text-primary-500 transition-colors">
                   <User size={20} />
-                </div>
+                </div> */}
                 <input
                   type="text"
                   required
@@ -57,9 +57,9 @@ const Register = () => {
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2 ml-1">Email Address</label>
               <div className="relative group">
-                <div className="absolute inset-y-0 left-0 w-12 flex items-center justify-center pointer-events-none text-gray-400 group-focus-within:text-primary-500 transition-colors">
+                {/* <div className="absolute inset-y-0 left-0 w-12 flex items-center justify-center pointer-events-none text-gray-400 group-focus-within:text-primary-500 transition-colors">
                   <Mail size={20} />
-                </div>
+                </div> */}
                 <input
                   type="email"
                   required
@@ -74,9 +74,9 @@ const Register = () => {
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2 ml-1">Password</label>
               <div className="relative group">
-                <div className="absolute inset-y-0 left-0 w-12 flex items-center justify-center pointer-events-none text-gray-400 group-focus-within:text-primary-500 transition-colors">
+                {/* <div className="absolute inset-y-0 left-0 w-12 flex items-center justify-center pointer-events-none text-gray-400 group-focus-within:text-primary-500 transition-colors">
                   <Lock size={20} />
-                </div>
+                </div> */}
                 <input
                   type="password"
                   required

@@ -1,0 +1,11 @@
+--- PULL --- 
+From https://github.com/adarsh745/Full-Stack-Restaurant-Reservation-Management-System
+ * branch            main       -> FETCH_HEAD
+   cd7e7d8..e2145ac  main       -> origin/main
+error: Your local changes to the following files would be overwritten by merge:
+	backend/server.js
+Please commit your changes or stash them before you merge.
+Updating cd7e7d8..e2145ac
+Aborting
+ 
+--- ADD --- 

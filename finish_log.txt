@@ -1,0 +1,9 @@
+--- GIT ADD --- 
+ 
+--- GIT COMMIT --- 
+[main cd7e7d8] Resolve merge conflict
+ 
+--- GIT PUSH --- 
+branch 'main' set up to track 'origin/main'.
+To https://github.com/adarsh745/Full-Stack-Restaurant-Reservation-Management-System.git
+   096b81b..cd7e7d8  main -> main

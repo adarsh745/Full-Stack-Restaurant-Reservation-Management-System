@@ -1,1 +1,67 @@
 --- GIT ADD --- 
+warning: in the working copy of 'git_output.txt', LF will be replaced by CRLF the next time Git touches it
+ 
+--- GIT COMMIT --- 
+[main (root-commit) 947c67b] Initial commit
+ 50 files changed, 12385 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 ADMIN_LOGIN_GUIDE.md
+ create mode 100644 COMPLETION_SUMMARY.md
+ create mode 100644 IMPLEMENTATION_SUMMARY.md
+ create mode 100644 README.md
+ create mode 100644 TESTING_GUIDE.md
+ create mode 100644 VALIDATION_FLOW.md
+ create mode 100644 VALIDATION_TESTS.md
+ create mode 100644 backend/config/db.js
+ create mode 100644 backend/controllers/authController.js
+ create mode 100644 backend/controllers/reservationController.js
+ create mode 100644 backend/controllers/tableController.js
+ create mode 100644 backend/controllers/userController.js
+ create mode 100644 backend/middlewares/authMiddleware.js
+ create mode 100644 backend/models/Reservation.js
+ create mode 100644 backend/models/Table.js
+ create mode 100644 backend/models/User.js
+ create mode 100644 backend/package-lock.json
+ create mode 100644 backend/package.json
+ create mode 100644 backend/routes/authRoutes.js
+ create mode 100644 backend/routes/reservationRoutes.js
+ create mode 100644 backend/routes/tableRoutes.js
+ create mode 100644 backend/seed.js
+ create mode 100644 backend/server.js
+ create mode 100644 backend/testReservations.js
+ create mode 100644 debug_git.bat
+ create mode 100644 do_push.bat
+ create mode 100644 frontend/index.html
+ create mode 100644 frontend/package-lock.json
+ create mode 100644 frontend/package.json
+ create mode 100644 frontend/postcss.config.cjs
+ create mode 100644 frontend/src/App.jsx
+ create mode 100644 frontend/src/components/Navbar.jsx
+ create mode 100644 frontend/src/components/Sidebar.jsx
+ create mode 100644 frontend/src/context/AuthContext.jsx
+ create mode 100644 frontend/src/index.css
+ create mode 100644 frontend/src/main.jsx
+ create mode 100644 frontend/src/pages/AdminDashboard.jsx
+ create mode 100644 frontend/src/pages/AdminReservations.jsx
+ create mode 100644 frontend/src/pages/AdminTables.jsx
+ create mode 100644 frontend/src/pages/CreateReservation.jsx
+ create mode 100644 frontend/src/pages/CustomerDashboard.jsx
+ create mode 100644 frontend/src/pages/Login.jsx
+ create mode 100644 frontend/src/pages/MyReservations.jsx
+ create mode 100644 frontend/src/pages/Register.jsx
+ create mode 100644 frontend/src/pages/Settings.jsx
+ create mode 100644 frontend/tailwind.config.js
+ create mode 100644 frontend/vite.config.js
+ create mode 100644 git_output.txt
+ create mode 100644 push_log.txt
+ 
+--- GIT PUSH --- 
+To https://github.com/adarsh745/Full-Stack-Restaurant-Reservation-Management-System.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/adarsh745/Full-Stack-Restaurant-Reservation-Management-System.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+ 

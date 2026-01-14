@@ -1,0 +1,18 @@
+--- GIT PULL --- 
+From https://github.com/adarsh745/Full-Stack-Restaurant-Reservation-Management-System
+ * branch            main       -> FETCH_HEAD
+ * [new branch]      main       -> origin/main
+warning: in the working copy of 'push_log.txt', LF will be replaced by CRLF the next time Git touches it
+Auto-merging README.md
+CONFLICT (add/add): Merge conflict in README.md
+Automatic merge failed; fix conflicts and then commit the result.
+ 
+--- GIT PUSH --- 
+To https://github.com/adarsh745/Full-Stack-Restaurant-Reservation-Management-System.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/adarsh745/Full-Stack-Restaurant-Reservation-Management-System.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+ 

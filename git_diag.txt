@@ -1,0 +1,54 @@
+--- STATUS --- 
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   backend/server.js
+	modified:   frontend/src/main.jsx
+	modified:   frontend/src/pages/Login.jsx
+	modified:   frontend/src/pages/Register.jsx
+	modified:   push_log.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	DEPLOYMENT_GUIDE.md
+	diagnose_and_push.bat
+	finish_log.txt
+	finish_push.bat
+	git_diag.txt
+	pull_log.txt
+	update_repo.bat
+
+no changes added to commit (use "git add" and/or "git commit -a")
+ 
+--- LOG --- 
+commit cd7e7d8191de1d9aedfbcb8765161b81e57ac388
+Merge: 947c67b 096b81b
+Author: adarsh745 <adarshjanjirala745@gmail.in>
+Date:   Wed Jan 14 16:22:29 2026 +0530
+
+    Resolve merge conflict
+
+commit 947c67b1b535f5b2e2ec4038d9672687aa73616b
+Author: adarsh745 <adarshjanjirala745@gmail.in>
+Date:   Wed Jan 14 16:21:15 2026 +0530
+
+    Initial commit
+
+commit 096b81bea0714fd1e8e6425a2176162dd3e09338
+Author: adarsh745 <145919884+adarsh745@users.noreply.github.com>
+Date:   Wed Jan 14 15:36:48 2026 +0530
+
+    Initial commit
+ 
+--- PUSH --- 
+To https://github.com/adarsh745/Full-Stack-Restaurant-Reservation-Management-System.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/adarsh745/Full-Stack-Restaurant-Reservation-Management-System.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.

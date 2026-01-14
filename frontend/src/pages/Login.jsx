@@ -39,9 +39,9 @@ const Login = () => {
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2 ml-1">Email Address</label>
               <div className="relative group">
-                <div className="absolute inset-y-0 left-0 w-12 flex items-center justify-center pointer-events-none text-gray-400 group-focus-within:text-primary-500 transition-colors">
-                  <Mail size={20} />
-                </div>
+                {/* <div className="absolute inset-y-0 left-0 w-12 flex items-center justify-center pointer-events-none text-gray-400 group-focus-within:text-primary-500 transition-colors">
+                  <Mail size={20} className='' />
+                </div> */}
                 <input
                   type="email"
                   required
@@ -61,13 +61,14 @@ const Login = () => {
                 </a>
               </div>
               <div className="relative group">
-                <div className="absolute inset-y-0 left-0 w-12 flex items-center justify-center pointer-events-none text-gray-400 group-focus-within:text-primary-500 transition-colors">
+                {/* <div className=" absolute inset-y-0 left-0 w-12 flex items-center justify-center pointer-events-none text-gray-400 group-focus-within:text-primary-500 transition-colors">
                   <Lock size={20} />
-                </div>
+                </div> */}
                 <input
+                
                   type="password"
                   required
-                  className="input-field pl-12"
+                  className="input-field"
                   placeholder="••••••••"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
