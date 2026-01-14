@@ -204,4 +204,3 @@ Built with modern web development best practices including:
 - Optimized database queries
 - User-centric design
 - Comprehensive documentation
-
